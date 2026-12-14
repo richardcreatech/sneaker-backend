@@ -16,6 +16,7 @@ const allowedOrigins = [
   process.env.FRONTEND_URL_PROD,
   "http://localhost:5173",
   "http://127.0.0.1:5173",
+  "https://my-sneaker-project.vercel.app"
 ].filter(Boolean);
 
 app.use(express.json());
