@@ -12,7 +12,7 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 const allowedOrigins = [
-  "https://my-sneaker-project.vercel.app"
+  "https://my-sneaker-themed-project.vercel.app"
 ].filter(Boolean);
 
 app.use(express.json());
