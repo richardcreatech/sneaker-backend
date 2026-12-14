@@ -33,6 +33,12 @@ app.use(
   }),
 );
 
+app.get("", (req , res) => {
+  res.json({
+    greeting: "Your using the sneaker api 👟"
+  })
+})
+
 app.use("/", authRoutes);
 app.use("/", productRoutes);
 app.use("/", categoryRoutes);
